@@ -1,8 +1,3 @@
-/// Design an algorithm to encode a list of strings to a single string.
-/// The encoded string is then decoded back to the original list of strings.
-///
-/// Given an integer array nums, return true if any value appears more than once in the array,
-/// otherwise return false.
 const std = @import("std");
 const assert = std.debug.assert;
 const testing = std.testing;
